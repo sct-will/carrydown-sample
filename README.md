@@ -1,5 +1,7 @@
 # Expense approvals, a carrydown sample
 
+[The sample walkthrough](https://carriedcontext.dev/sample/) explains every artifact in this repository with an excerpt and follows one change through the project.
+
 An AI agent plans the project around real people, then carries the architecture to every issue and every engineer's coding agent. This is what [carrydown](https://github.com/sct-will/carrydown) made from one document. The ground truth is a short architecture document for a fictional expense approvals service, with its requirements, two governance rules, a development standard and a business analyst note, and the company, the people and the dates are invented. Everything else here is real output of the skills: the plan, one specification per work item, the engineers' skill, and on GitHub the issues and a public project board. Two skills you install, one skill is generated for your engineers.
 
 Start with one work item. [WI-03](https://github.com/sct-will/carrydown-sample/issues/9), the approval routing engine, is a GitHub issue whose AI engineering notes link to [its specification](docs/spec/m2-route-to-approvers/wi-03-routing-engine.md). That specification cites sections 3.4, 3.5 and 7.1 of the document. That chain, from issue to specification to paragraph, is what an engineer's coding agent reads before it changes code.
@@ -8,7 +10,9 @@ Start with one work item. [WI-03](https://github.com/sct-will/carrydown-sample/i
 
 **Look.** Open the [public board](https://github.com/users/sct-will/projects/2), click WI-03, then follow its specification link to the sections it cites. No account and no install.
 
-**Install.** Run `npx skills add sct-will/carrydown` in a project folder, give your agent the path to `ground-truth/architecture.md` from this repository, and tell it "Set up a project plan from this document." Compare your plan with this one. Nothing is written to GitHub until you say yes.
+**Try.** [Run the sample with your coding agent](https://carriedcontext.dev/sample/#run). Your coding agent runs the engineers' skill in this repository on WI-03 and stops at a plan, before any code. No GitHub account and no token.
+
+**Use your own documents.** [Install carrydown](https://carriedcontext.dev/docs/setup/) to plan your own project from your documents. Nothing is written to GitHub until you say yes.
 
 ## The board
 
@@ -47,7 +51,7 @@ After the write, the verification step checked the counts through GitHub.
 
 ## Plan
 
-The checker's report on the plan, with the sample's fictional `people.yaml` loaded: the sources, the staffing context, the schedule, the load table, the critical path, the target, the fit of each item in its window, the earliest finish, the external items, the checkpoints and the planning review. The checker found 15 files clean and 0 findings.
+The checker's report on the plan, with the sample's fictional `people.yaml` loaded: the sources, the staffing context, the schedule, the load table, the critical path, the target, the fit of each item in its window, the earliest finish, the external items, the checkpoints and the planning review. The checker found 15 files clean and 0 findings. The sources line reads "not rendered" because the released plan keeps no path for its sources; the rendering itself is in `docs/ground-truth/`, as the table under "What is here" shows.
 
 ```text
 Plan: Expense approvals
